@@ -1,0 +1,89 @@
+[
+  {
+    "id": "explicit-t-01",
+    "type": "truth",
+    "intensity": "explicit",
+    "text": "What's a fantasy you've never said out loud to anyone?",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-t-02",
+    "type": "truth",
+    "intensity": "explicit",
+    "text": "What's the most spontaneous place you've ever hooked up?",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-t-03",
+    "type": "truth",
+    "intensity": "explicit",
+    "text": "What's a turn-on you have that you'd never admit on a first date?",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-t-04",
+    "type": "truth",
+    "intensity": "explicit",
+    "text": "What's something you tried once and would absolutely never do again?",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-t-05",
+    "type": "truth",
+    "intensity": "explicit",
+    "text": "Where's the biggest gap between what you say you want in bed and what you actually want?",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-t-06",
+    "type": "truth",
+    "intensity": "explicit",
+    "text": "What made your most memorable hookup memorable? No names.",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-d-01",
+    "type": "dare",
+    "intensity": "explicit",
+    "text": "Describe your type in bed in one sentence. The group gets exactly one follow-up question.",
+    "tags": ["nsfw", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "explicit-d-02",
+    "type": "dare",
+    "intensity": "explicit",
+    "text": "Post the filthiest text you've ever sent that you're willing to share. Redact the names.",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-d-03",
+    "type": "dare",
+    "intensity": "explicit",
+    "text": "Write a one-line dirty limerick about the player before you in turn order.",
+    "tags": ["nsfw", "wordplay", "group"],
+    "minPlayers": 2
+  },
+  {
+    "id": "explicit-d-04",
+    "type": "dare",
+    "intensity": "explicit",
+    "text": "Let the group ask you one explicit question. You answer it honestly or you skip.",
+    "tags": ["nsfw", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "explicit-d-05",
+    "type": "dare",
+    "intensity": "explicit",
+    "text": "Confess a kink the group would never guess you had.",
+    "tags": ["nsfw", "confession"]
+  },
+  {
+    "id": "explicit-d-06",
+    "type": "dare",
+    "intensity": "explicit",
+    "text": "Narrate the hottest sixty seconds you've ever had, but you have to keep it under twenty words.",
+    "tags": ["nsfw", "wordplay"]
+  }
+]
