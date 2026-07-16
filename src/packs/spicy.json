@@ -1,0 +1,92 @@
+[
+  {
+    "id": "spicy-t-01",
+    "type": "truth",
+    "intensity": "spicy",
+    "text": "What's the boldest thing you've ever done to get someone's attention?",
+    "tags": ["flirty", "confession"]
+  },
+  {
+    "id": "spicy-t-02",
+    "type": "truth",
+    "intensity": "spicy",
+    "text": "Have you ever had a crush on someone you definitely shouldn't have? No names required.",
+    "tags": ["flirty", "confession"]
+  },
+  {
+    "id": "spicy-t-03",
+    "type": "truth",
+    "intensity": "spicy",
+    "text": "Describe your type specifically enough that the group could pick your ex out of a lineup.",
+    "tags": ["flirty", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "spicy-t-04",
+    "type": "truth",
+    "intensity": "spicy",
+    "text": "What's a message you've sent that you regretted the second it delivered?",
+    "tags": ["confession"]
+  },
+  {
+    "id": "spicy-t-05",
+    "type": "truth",
+    "intensity": "spicy",
+    "text": "Rate your own flirting 1 to 10, then defend the number against the group.",
+    "tags": ["flirty", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "spicy-t-06",
+    "type": "truth",
+    "intensity": "spicy",
+    "text": "What's the most unusual place you've ever kissed someone?",
+    "tags": ["flirty", "confession"]
+  },
+  {
+    "id": "spicy-d-01",
+    "type": "dare",
+    "intensity": "spicy",
+    "text": "Write a pickup line aimed at the next player in turn order. Commit to the bit.",
+    "tags": ["flirty", "group"],
+    "minPlayers": 2
+  },
+  {
+    "id": "spicy-d-02",
+    "type": "dare",
+    "intensity": "spicy",
+    "text": "Text someone outside this game \"I've been thinking about you\" and post the reply when it lands.",
+    "tags": ["chaos", "flirty"]
+  },
+  {
+    "id": "spicy-d-03",
+    "type": "dare",
+    "intensity": "spicy",
+    "text": "Describe your ideal night with someone in exactly three words. The group votes: hot or tragic.",
+    "tags": ["flirty", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "spicy-d-04",
+    "type": "dare",
+    "intensity": "spicy",
+    "text": "Let the group pick your Discord status. It stays up until the session ends.",
+    "tags": ["chaos", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "spicy-d-05",
+    "type": "dare",
+    "intensity": "spicy",
+    "text": "Name your celebrity hall pass and survive the roast that follows.",
+    "tags": ["flirty", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "spicy-d-06",
+    "type": "dare",
+    "intensity": "spicy",
+    "text": "Describe what you're wearing right now like you're narrating a perfume ad.",
+    "tags": ["flirty", "chaos"]
+  }
+]

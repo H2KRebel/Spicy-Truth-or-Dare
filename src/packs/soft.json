@@ -1,0 +1,90 @@
+[
+  {
+    "id": "soft-t-01",
+    "type": "truth",
+    "intensity": "soft",
+    "text": "What's the most embarrassing thing in your search history right now?",
+    "tags": ["icebreaker", "confession"]
+  },
+  {
+    "id": "soft-t-02",
+    "type": "truth",
+    "intensity": "soft",
+    "text": "Who here would you trust with your phone unlocked for an hour, and who absolutely not?",
+    "tags": ["icebreaker", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "soft-t-03",
+    "type": "truth",
+    "intensity": "soft",
+    "text": "What's a compliment someone gave you that you still think about?",
+    "tags": ["icebreaker", "wholesome"]
+  },
+  {
+    "id": "soft-t-04",
+    "type": "truth",
+    "intensity": "soft",
+    "text": "What's the worst pickup line you've ever used, or had used on you?",
+    "tags": ["icebreaker", "flirty"]
+  },
+  {
+    "id": "soft-t-05",
+    "type": "truth",
+    "intensity": "soft",
+    "text": "What's the biggest lie you've told to get out of plans?",
+    "tags": ["confession"]
+  },
+  {
+    "id": "soft-t-06",
+    "type": "truth",
+    "intensity": "soft",
+    "text": "Describe your ideal first date in one sentence. Be honest, not impressive.",
+    "tags": ["icebreaker", "flirty"]
+  },
+  {
+    "id": "soft-d-01",
+    "type": "dare",
+    "intensity": "soft",
+    "text": "Change your server nickname to whatever the group agrees on and keep it until the session ends.",
+    "tags": ["chaos", "group"],
+    "minPlayers": 3
+  },
+  {
+    "id": "soft-d-02",
+    "type": "dare",
+    "intensity": "soft",
+    "text": "Post the oldest meme saved on your phone. No context, no defending it.",
+    "tags": ["chaos"]
+  },
+  {
+    "id": "soft-d-03",
+    "type": "dare",
+    "intensity": "soft",
+    "text": "Speak only in emoji until your next turn comes around.",
+    "tags": ["chaos", "ongoing"]
+  },
+  {
+    "id": "soft-d-04",
+    "type": "dare",
+    "intensity": "soft",
+    "text": "Post an unhinged all-caps rant about the last mildly annoying thing that happened to you.",
+    "tags": ["chaos"]
+  },
+  {
+    "id": "soft-d-05",
+    "type": "dare",
+    "intensity": "soft",
+    "text": "Let the player before you write your next message. You send it word for word.",
+    "tags": ["chaos", "group"],
+    "minPlayers": 2
+  },
+  {
+    "id": "soft-d-06",
+    "type": "dare",
+    "intensity": "soft",
+    "text": "Give every player here a specific compliment. Generic ones don't count and the group decides.",
+    "tags": ["wholesome", "group"],
+    "minPlayers": 3
+  }
+]
